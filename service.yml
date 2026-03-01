@@ -6,6 +6,6 @@ spec:
   selector:
     app.kubernetes.io/name: web-deploy
   type: ClusterIP
-  port:
+  ports:
   - protocol: TCP
     port: 80
